@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace TarkovSensitivityFix
 {
-    [BepInPlugin("com.yourname.tarkovsensitivity", "Tarkov Sensitivity Fix", "1.1.0")]
+    [BepInPlugin("com.yunwulian.tarkovsensitivity", "Tarkov Sensitivity Fix", "1.1.0")]
     public class SensitivityPlugin : BaseUnityPlugin
     {
         private static ConfigEntry<bool> modEnabled;
